@@ -7,7 +7,7 @@ Let's dive right in!
  1. This tutorial will use one of the public VanDam recordings, available [here](http://homebank.talkbank.org/media/VanDam/RJ22/RJ22_020710b.mp3) (recording RJ22_020710b)
  1. Copy that file to the same folder where you installed Eesen Transcriber
  1. To initiate transcription, run the shell command `vagrant ssh -c 'speech2text.sh /vagrant/RJ22_020710b.mp3'`
- 1. You should see [lots of output]([[output2.md]])
+ 1. You should see [lots of output](https://github.com/srvk/eesen-transcriber/wiki/output-from-speech2text.sh-of-RJ22_020710b.mp3)
  1. When finished, the resulting transcription files will be in a sub-folder with names `build/output/RJ22_020710b.*`
  1. Launch ELAN in the normal way
  1. We want to import the transcription and audio into ELAN. Use the `File->Import->Transcriber File` menu to navigate to the file in relative path `build/output/RJ22_020710b.trs`
